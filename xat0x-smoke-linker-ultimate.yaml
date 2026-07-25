@@ -666,7 +666,6 @@ action:
             data:
               channel: alarm_stream
               priority: high
-              sound: '{{ prepared_firstalarm_android_sound }}'
               push:
                 sound:
                   name: '{{ prepared_firstalarm_ios_sound }}'
@@ -680,7 +679,6 @@ action:
             data:
               channel: alarm_stream
               priority: high
-              sound: '{{ prepared_allalarm_android_sound }}'
               push:
                 sound:
                   name: '{{ prepared_allalarm_ios_sound }}'
@@ -733,7 +731,6 @@ action:
                         channel: alarm_stream
                         priority: high
                         ttl: 0
-                        sound: '{{ prepared_firstalarm_android_sound }}'
                         push:
                           sound:
                             name: '{{ prepared_firstalarm_ios_sound }}'
@@ -1145,7 +1142,6 @@ action:
                 channel: alarm_stream
                 priority: high
                 ttl: 0
-                sound: '{{ prepared_allalarm_android_sound }}'
                 push:
                   sound:
                     name: '{{ prepared_allalarm_ios_sound }}'
@@ -1206,7 +1202,6 @@ action:
                         channel: alarm_stream
                         priority: high
                         ttl: 0
-                        sound: '{{ prepared_allalarm_android_sound }}'
                         push:
                           sound:
                             name: '{{ prepared_allalarm_ios_sound }}'
